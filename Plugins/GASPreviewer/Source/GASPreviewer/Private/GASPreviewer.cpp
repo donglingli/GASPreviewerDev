@@ -15,11 +15,15 @@
 #include "Widgets/Docking/SDockTab.h"
 #include "Widgets/Text/STextBlock.h"
 
+#include "GASPreviewerLog.h"
+
 #define LOCTEXT_NAMESPACE "FGASPreviewerModule"
 
 static TUniquePtr<FPreviewScene> GPreviewScene;
 
 static const FName GASPreviewerTabName(TEXT("GASPreviewer"));
+
+DEFINE_LOG_CATEGORY(LogGASPreviewer);
 
 static TSharedRef<SDockTab> SpawnPreviewerTab(const FSpawnTabArgs& Args)
 {
