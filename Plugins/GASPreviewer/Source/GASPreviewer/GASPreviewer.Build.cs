@@ -23,7 +23,8 @@ public class GASPreviewer : ModuleRules
 				"CoreUObject",
 				"Engine",
 				"Slate",
-				"SlateCore"
+				"SlateCore",
+				"UnrealEd"
 				// ... add private dependencies that you statically link with here ...	
 			}
 			);
