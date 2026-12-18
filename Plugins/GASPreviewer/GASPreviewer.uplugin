@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "GASPreviewer",
+	"Description": "An integrated GAS Ability Visual Preview and Analysis Toolkit.",
+	"Category": "Other",
+	"CreatedBy": "DoricLi",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "GASPreviewer",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
