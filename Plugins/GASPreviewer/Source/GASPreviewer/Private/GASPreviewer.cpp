@@ -7,7 +7,7 @@
 
 #include "Framework/Docking/TabManager.h"
 #include "Widgets/Docking/SDockTab.h"
-#include "Widgets/Text/STextBlock.h"
+#include "UI/GASPreviewViewport.h"
 
 #include "GASPreviewerLog.h"
 
@@ -24,11 +24,7 @@ static TSharedRef<SDockTab> SpawnPreviewerTab(const FSpawnTabArgs& Args)
 	return SNew(SDockTab)
 		.TabRole(ETabRole::NomadTab)
 		[
-			SNew(STextBlock)
-				.Text(LOCTEXT(
-					"PreviewerWelcomeText",
-					"GAS Previewer"
-				))
+			SNew(SGASPreviewViewport)
 		];
 }
 
