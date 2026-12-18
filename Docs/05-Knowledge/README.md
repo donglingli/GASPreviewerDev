@@ -1,5 +1,13 @@
 # 技术经验与排障
 
+## 插件日志分类（已验证）
+
+Private/GASPreviewerLog.h 声明 LogGASPreviewer，GASPreviewer.cpp 文件作用域定义一次。模块与场景输出均已验证，重复前缀已删除。
+
+## 派生类成员隐藏
+
+UE 5.8 PreviewScene.h 第 128 行定义 PreviewWorld，第 92 行 GetWorld() 返回该成员。自由函数迁为成员函数时应核对基类名称。局部变量改名后也要检查使用点，旧名称可能仍解析为基类成员。
+
 ## Slate 编译失败
 
 用户看到 StaticAssertCompleteType.h 的 IntelliSense E0842。实际 UBT 报 C2440、C2664，SpawnPreviewerTab 将 TSharedRef 误写成 TShaderRef。FOnSpawnTab 要求返回 TSharedRef<SDockTab>。C2143、C2059 来自 OpenPreviewerWindowCommand 的分号写在外层右括号之前。用户修正后成功开窗。
